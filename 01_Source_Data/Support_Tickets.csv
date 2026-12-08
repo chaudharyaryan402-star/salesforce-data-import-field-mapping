@@ -1,0 +1,101 @@
+﻿Ticket_Code,Customer_Code,Plan_Code,Subject,Status,Priority,Opened_Date,Description
+TKT-00001,CUST-0001,PLAN-0001,Customer Support Request 001,New,Low,2026-01-05,Customer requested assistance with account access.
+TKT-00002,CUST-0002,PLAN-0002,Customer Support Request 002,In Progress,Medium,2026-01-07,Customer reported an issue with the active service plan.
+TKT-00003,CUST-0003,PLAN-0003,Customer Support Request 003,Waiting on Customer,High,2026-01-09,Customer requested an update regarding the support request.
+TKT-00004,CUST-0004,PLAN-0004,Customer Support Request 004,Closed,Critical,2026-01-11,Customer requested assistance with account access.
+TKT-00005,CUST-0005,PLAN-0005,Customer Support Request 005,New,Low,2026-01-13,Customer reported an issue with the active service plan.
+TKT-00006,CUST-0006,PLAN-0006,Customer Support Request 006,In Progress,Medium,2026-01-15,Customer requested an update regarding the support request.
+TKT-00007,CUST-0007,PLAN-0007,Customer Support Request 007,Waiting on Customer,High,2026-01-17,Customer requested assistance with account access.
+TKT-00008,CUST-0008,PLAN-0008,Customer Support Request 008,Closed,Critical,2026-01-19,Customer reported an issue with the active service plan.
+TKT-00009,CUST-0009,PLAN-0009,Customer Support Request 009,New,Low,2026-01-21,Customer requested an update regarding the support request.
+TKT-00010,CUST-0010,PLAN-0010,Customer Support Request 010,In Progress,Medium,2026-01-23,Customer requested assistance with account access.
+TKT-00011,CUST-0011,PLAN-0011,Customer Support Request 011,Waiting on Customer,High,2026-01-25,Customer reported an issue with the active service plan.
+TKT-00012,CUST-0012,PLAN-0012,Customer Support Request 012,Closed,Critical,2026-01-27,Customer requested an update regarding the support request.
+TKT-00013,CUST-0013,PLAN-0013,Customer Support Request 013,New,Low,2026-01-29,Customer requested assistance with account access.
+TKT-00014,CUST-0014,PLAN-0014,Customer Support Request 014,In Progress,Medium,2026-01-31,Customer reported an issue with the active service plan.
+TKT-00015,CUST-0015,PLAN-0015,Customer Support Request 015,Waiting on Customer,High,2026-02-02,Customer requested an update regarding the support request.
+TKT-00016,CUST-0016,PLAN-0016,Customer Support Request 016,Closed,Critical,2026-02-04,Customer requested assistance with account access.
+TKT-00017,CUST-0017,PLAN-0017,Customer Support Request 017,New,Low,2026-02-06,Customer reported an issue with the active service plan.
+TKT-00018,CUST-0018,PLAN-0018,Customer Support Request 018,In Progress,Medium,2026-02-08,Customer requested an update regarding the support request.
+TKT-00019,CUST-0019,PLAN-0019,Customer Support Request 019,Waiting on Customer,High,2026-02-10,Customer requested assistance with account access.
+TKT-00020,CUST-0020,PLAN-0020,Customer Support Request 020,Closed,Critical,2026-02-12,Customer reported an issue with the active service plan.
+TKT-00021,CUST-0021,PLAN-0021,Customer Support Request 021,New,Low,2026-02-14,Customer requested an update regarding the support request.
+TKT-00022,CUST-0022,PLAN-0022,Customer Support Request 022,In Progress,Medium,2026-02-16,Customer requested assistance with account access.
+TKT-00023,CUST-0023,PLAN-0023,Customer Support Request 023,Waiting on Customer,High,2026-02-18,Customer reported an issue with the active service plan.
+TKT-00024,CUST-0024,PLAN-0024,Customer Support Request 024,Closed,Critical,2026-02-20,Customer requested an update regarding the support request.
+TKT-00025,CUST-0025,PLAN-0025,Customer Support Request 025,New,Low,2026-02-22,Customer requested assistance with account access.
+TKT-00026,CUST-0026,PLAN-0026,Customer Support Request 026,In Progress,Medium,2026-02-24,Customer reported an issue with the active service plan.
+TKT-00027,CUST-0027,PLAN-0027,Customer Support Request 027,Waiting on Customer,High,2026-02-26,Customer requested an update regarding the support request.
+TKT-00028,CUST-0028,PLAN-0028,Customer Support Request 028,Closed,Critical,2026-02-28,Customer requested assistance with account access.
+TKT-00029,CUST-0029,PLAN-0029,Customer Support Request 029,New,Low,2026-03-02,Customer reported an issue with the active service plan.
+TKT-00030,CUST-0030,PLAN-0030,Customer Support Request 030,In Progress,Medium,2026-03-04,Customer requested an update regarding the support request.
+TKT-00031,CUST-0031,PLAN-0031,Customer Support Request 031,Waiting on Customer,High,2026-03-06,Customer requested assistance with account access.
+TKT-00032,CUST-0032,PLAN-0032,Customer Support Request 032,Closed,Critical,2026-03-08,Customer reported an issue with the active service plan.
+TKT-00033,CUST-0033,PLAN-0033,Customer Support Request 033,New,Low,2026-03-10,Customer requested an update regarding the support request.
+TKT-00034,CUST-0034,PLAN-0034,Customer Support Request 034,In Progress,Medium,2026-03-12,Customer requested assistance with account access.
+TKT-00035,CUST-0035,PLAN-0035,Customer Support Request 035,Waiting on Customer,High,2026-03-14,Customer reported an issue with the active service plan.
+TKT-00036,CUST-0036,PLAN-0036,Customer Support Request 036,Closed,Critical,2026-03-16,Customer requested an update regarding the support request.
+TKT-00037,CUST-0037,PLAN-0037,Customer Support Request 037,New,Low,2026-03-18,Customer requested assistance with account access.
+TKT-00038,CUST-0038,PLAN-0038,Customer Support Request 038,In Progress,Medium,2026-03-20,Customer reported an issue with the active service plan.
+TKT-00039,CUST-0039,PLAN-0039,Customer Support Request 039,Waiting on Customer,High,2026-03-22,Customer requested an update regarding the support request.
+TKT-00040,CUST-0040,PLAN-0040,Customer Support Request 040,Closed,Critical,2026-03-24,Customer requested assistance with account access.
+TKT-00041,CUST-0041,PLAN-0041,Customer Support Request 041,New,Low,2026-03-26,Customer reported an issue with the active service plan.
+TKT-00042,CUST-0042,PLAN-0042,Customer Support Request 042,In Progress,Medium,2026-03-28,Customer requested an update regarding the support request.
+TKT-00043,CUST-0043,PLAN-0043,Customer Support Request 043,Waiting on Customer,High,2026-03-30,Customer requested assistance with account access.
+TKT-00044,CUST-0044,PLAN-0044,Customer Support Request 044,Closed,Critical,2026-04-01,Customer reported an issue with the active service plan.
+TKT-00045,CUST-0045,PLAN-0045,Customer Support Request 045,New,Low,2026-04-03,Customer requested an update regarding the support request.
+TKT-00046,CUST-0046,PLAN-0046,Customer Support Request 046,In Progress,Medium,2026-04-05,Customer requested assistance with account access.
+TKT-00047,CUST-0047,PLAN-0047,Customer Support Request 047,Waiting on Customer,High,2026-04-07,Customer reported an issue with the active service plan.
+TKT-00048,CUST-0048,PLAN-0048,Customer Support Request 048,Closed,Critical,2026-04-09,Customer requested an update regarding the support request.
+TKT-00049,CUST-0049,PLAN-0049,Customer Support Request 049,New,Low,2026-04-11,Customer requested assistance with account access.
+TKT-00050,CUST-0050,PLAN-0050,Customer Support Request 050,In Progress,Medium,2026-04-13,Customer reported an issue with the active service plan.
+TKT-00051,CUST-0051,PLAN-0051,Customer Support Request 051,Waiting on Customer,High,2026-04-15,Customer requested an update regarding the support request.
+TKT-00052,CUST-0052,PLAN-0052,Customer Support Request 052,Closed,Critical,2026-04-17,Customer requested assistance with account access.
+TKT-00053,CUST-0053,PLAN-0053,Customer Support Request 053,New,Low,2026-04-19,Customer reported an issue with the active service plan.
+TKT-00054,CUST-0054,PLAN-0054,Customer Support Request 054,In Progress,Medium,2026-04-21,Customer requested an update regarding the support request.
+TKT-00055,CUST-0055,PLAN-0055,Customer Support Request 055,Waiting on Customer,High,2026-04-23,Customer requested assistance with account access.
+TKT-00056,CUST-0056,PLAN-0056,Customer Support Request 056,Closed,Critical,2026-04-25,Customer reported an issue with the active service plan.
+TKT-00057,CUST-0057,PLAN-0057,Customer Support Request 057,New,Low,2026-04-27,Customer requested an update regarding the support request.
+TKT-00058,CUST-0058,PLAN-0058,Customer Support Request 058,In Progress,Medium,2026-04-29,Customer requested assistance with account access.
+TKT-00059,CUST-0059,PLAN-0059,Customer Support Request 059,Waiting on Customer,High,2026-05-01,Customer reported an issue with the active service plan.
+TKT-00060,CUST-0060,PLAN-0060,Customer Support Request 060,Closed,Critical,2026-05-03,Customer requested an update regarding the support request.
+TKT-00061,CUST-0061,PLAN-0061,Customer Support Request 061,New,Low,2026-05-05,Customer requested assistance with account access.
+TKT-00062,CUST-0062,PLAN-0062,Customer Support Request 062,In Progress,Medium,2026-05-07,Customer reported an issue with the active service plan.
+TKT-00063,CUST-0063,PLAN-0063,Customer Support Request 063,Waiting on Customer,High,2026-05-09,Customer requested an update regarding the support request.
+TKT-00064,CUST-0064,PLAN-0064,Customer Support Request 064,Closed,Critical,2026-05-11,Customer requested assistance with account access.
+TKT-00065,CUST-0065,PLAN-0065,Customer Support Request 065,New,Low,2026-05-13,Customer reported an issue with the active service plan.
+TKT-00066,CUST-0066,PLAN-0066,Customer Support Request 066,In Progress,Medium,2026-05-15,Customer requested an update regarding the support request.
+TKT-00067,CUST-0067,PLAN-0067,Customer Support Request 067,Waiting on Customer,High,2026-05-17,Customer requested assistance with account access.
+TKT-00068,CUST-0068,PLAN-0068,Customer Support Request 068,Closed,Critical,2026-05-19,Customer reported an issue with the active service plan.
+TKT-00069,CUST-0069,PLAN-0069,Customer Support Request 069,New,Low,2026-05-21,Customer requested an update regarding the support request.
+TKT-00070,CUST-0070,PLAN-0070,Customer Support Request 070,In Progress,Medium,2026-05-23,Customer requested assistance with account access.
+TKT-00071,CUST-0071,PLAN-0071,Customer Support Request 071,Waiting on Customer,High,2026-05-25,Customer reported an issue with the active service plan.
+TKT-00072,CUST-0072,PLAN-0072,Customer Support Request 072,Closed,Critical,2026-05-27,Customer requested an update regarding the support request.
+TKT-00073,CUST-0073,PLAN-0073,Customer Support Request 073,New,Low,2026-05-29,Customer requested assistance with account access.
+TKT-00074,CUST-0074,PLAN-0074,Customer Support Request 074,In Progress,Medium,2026-05-31,Customer reported an issue with the active service plan.
+TKT-00075,CUST-0075,PLAN-0075,Customer Support Request 075,Waiting on Customer,High,2026-06-02,Customer requested an update regarding the support request.
+TKT-00076,CUST-0076,PLAN-0076,Customer Support Request 076,Closed,Critical,2026-06-04,Customer requested assistance with account access.
+TKT-00077,CUST-0077,PLAN-0077,Customer Support Request 077,New,Low,2026-06-06,Customer reported an issue with the active service plan.
+TKT-00078,CUST-0078,PLAN-0078,Customer Support Request 078,In Progress,Medium,2026-06-08,Customer requested an update regarding the support request.
+TKT-00079,CUST-0079,PLAN-0079,Customer Support Request 079,Waiting on Customer,High,2026-06-10,Customer requested assistance with account access.
+TKT-00080,CUST-0080,PLAN-0080,Customer Support Request 080,Closed,Critical,2026-06-12,Customer reported an issue with the active service plan.
+TKT-00081,CUST-0001,PLAN-0001,Customer Support Request 081,New,Low,2026-06-14,Customer requested an update regarding the support request.
+TKT-00082,CUST-0002,PLAN-0002,Customer Support Request 082,In Progress,Medium,2026-06-16,Customer requested assistance with account access.
+TKT-00083,CUST-0003,PLAN-0003,Customer Support Request 083,Waiting on Customer,High,2026-06-18,Customer reported an issue with the active service plan.
+TKT-00084,CUST-0004,PLAN-0004,Customer Support Request 084,Closed,Critical,2026-06-20,Customer requested an update regarding the support request.
+TKT-00085,CUST-0005,PLAN-0005,Customer Support Request 085,New,Low,2026-06-22,Customer requested assistance with account access.
+TKT-00086,CUST-0006,PLAN-0006,Customer Support Request 086,In Progress,Medium,2026-06-24,Customer reported an issue with the active service plan.
+TKT-00087,CUST-0007,PLAN-0007,Customer Support Request 087,Waiting on Customer,High,2026-06-26,Customer requested an update regarding the support request.
+TKT-00088,CUST-0008,PLAN-0008,Customer Support Request 088,Closed,Critical,2026-06-28,Customer requested assistance with account access.
+TKT-00089,CUST-0009,PLAN-0009,Customer Support Request 089,New,Low,2026-06-30,Customer reported an issue with the active service plan.
+TKT-00090,CUST-0010,PLAN-0010,Customer Support Request 090,In Progress,Medium,2026-07-02,Customer requested an update regarding the support request.
+TKT-00091,CUST-0011,PLAN-0011,Customer Support Request 091,Waiting on Customer,High,2026-07-04,Customer requested assistance with account access.
+TKT-00092,CUST-0012,PLAN-0012,Customer Support Request 092,Closed,Critical,2026-07-06,Customer reported an issue with the active service plan.
+TKT-00093,CUST-0013,PLAN-0013,Customer Support Request 093,New,Low,2026-07-08,Customer requested an update regarding the support request.
+TKT-00094,CUST-0014,PLAN-0014,Customer Support Request 094,In Progress,Medium,2026-07-10,Customer requested assistance with account access.
+TKT-00095,CUST-0015,PLAN-0015,Customer Support Request 095,Waiting on Customer,High,2026-07-12,Customer reported an issue with the active service plan.
+TKT-00096,CUST-0016,PLAN-0016,Customer Support Request 096,Closed,Critical,2026-07-14,Customer requested an update regarding the support request.
+TKT-00097,CUST-0017,PLAN-0017,Customer Support Request 097,New,Low,2026-07-16,Customer requested assistance with account access.
+TKT-00098,CUST-0018,PLAN-0018,Customer Support Request 098,In Progress,Medium,2026-07-18,Customer reported an issue with the active service plan.
+TKT-00099,CUST-9999,PLAN-0019,Customer Support Request 099,Waiting on Customer,High,2026-07-20,Customer requested an update regarding the support request.
+TKT-00100,CUST-0020,PLAN-9999,Customer Support Request 100,Closed,Critical,2026-07-22,Customer requested assistance with account access.
